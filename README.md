@@ -5,6 +5,13 @@ Two ESP32 boards over **ESP-NOW**: a safety/weigh station that checks and counts
 
 > EL335 Introduction to Sensors and Actuators — Bangkok University
 
+## ภาพผลงาน / Prototype
+![AGV car on the left and the safety station with parking lot on the right](docs/images/agv-prototype.jpg)
+
+ซ้าย: รถ AGV (ESP32 + L298N) · ขวา: สถานีตรวจรับและลานจอด (ESP32 + HC-SR04, Load cell, IR, เซอร์โวไม้กั้น)
+
+Left: AGV car (ESP32 + L298N) · Right: safety station and parking lot (ESP32 + HC-SR04, load cell, IR sensors, servo gate)
+
 ## ภาพรวม / Overview
 | Node | หน้าที่ |
 |---|---|
@@ -32,6 +39,7 @@ firmware/car_mcu2       โค้ดรถ (ESP32 #2)
 tools/loadcell_calibration   คาลิเบรตโหลดเซลล์ (ใช้ครั้งแรก)
 tools/hcsr04_test            ทดสอบ HC-SR04
 docs/                        PCB layout + assembly guide
+docs/images/                 รูปผลงาน / prototype photos
 ```
 
 ## Build
